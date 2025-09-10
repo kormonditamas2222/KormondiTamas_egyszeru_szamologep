@@ -7,6 +7,11 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
+        <TextBox x:Name="tb_be" TextWrapping="Wrap" Text="" Margin="112,174,400,173" FontSize="40"/>
+        <Button x:Name="btn_be" Content="Számolás" HorizontalAlignment="Left" Margin="571,0,0,0" VerticalAlignment="Center" FontSize="30" Height="87" Width="142" Click="btn_be_Click"/>
+        <Label x:Name="lb_ki" Content="" HorizontalAlignment="Left" Margin="112,303,0,0" VerticalAlignment="Top" FontSize="40"/>
+        <Button x:Name="btn_c" Content="C" HorizontalAlignment="Left" Margin="474,0,0,0" VerticalAlignment="Center" Width="30" Height="30" Click="btn_c_Click"/>
+        <Label Content="Elemeket szóközzel elválasztani" HorizontalAlignment="Left" Margin="554,43,0,0" VerticalAlignment="Top"/>
 
     </Grid>
 </Window>
